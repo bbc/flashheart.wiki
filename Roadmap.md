@@ -4,3 +4,4 @@
 - [ ] Migrate to TS 
 - [ ] Support for cert configuration 
 - [ ] Support switching out HTTP client 
+- [ ] Rewrite documentation  
