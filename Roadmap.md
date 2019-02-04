@@ -1,4 +1,4 @@
-## Version 2 
+## Version 3 
 ### Typescript migration 
 - [ ] Patch security issues
 - [ ] Migrate to TS 
