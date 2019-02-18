@@ -1,7 +1,7 @@
 ## Version 3 
 ### Typescript migration 
-- [ ] Patch security issues
-- [ ] Migrate to TS 
-- [ ] Support for cert configuration 
-- [ ] Support switching out HTTP client 
-- [ ] Rewrite documentation  
+- [x] Patch security issues
+- [x] Migrate to TS 
+- [x] Support for cert configuration 
+- [x] Support switching out HTTP client 
+- [x] Rewrite documentation  
