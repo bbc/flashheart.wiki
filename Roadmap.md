@@ -5,3 +5,6 @@
 - [x] Support for cert configuration 
 - [x] Support switching out HTTP client 
 - [x] Rewrite documentation  
+
+### Enhancements 
+- [ ] Rate limiting see [rate limiting](https://github.com/bbc/flashheart/issues/90)
